@@ -1,14 +1,14 @@
-1) Seek and destroy.
+1)Seek and destroy.
 
 The first review is the search function "SRCH" duplicates the selected objects. Search the position and rotation of coordinates in space: https://youtu.be/MZ1GiW5RNyc I tried to implement a search function for duplicates. this feature I saw in G. M.
 
 https://youtu.be/I1_xVNE2N_8
 
-2) Girdle them all
+2)Girdle them all
 
 The Button "CW": create the one ring or the connection of the two rings (bézier_curve). For me it was important to keep the inner diameter of the ring edit the diameter of the profile https://youtu.be/qQLArdlLAiE Now it is possible to freely choose one of the three profiles of the section of the circle and the curve https://youtu.be/vfmaixzXr8s
 
-3) Bevel & magic & rock&roll
+3)Bevel & magic & rock&roll
 
 The Button "Bv ||" https://youtu.be/b0_sAtNMQQA V 0.2 ]https://youtu.be/nQX2Ch1_dXA
 
@@ -21,7 +21,7 @@ https://youtu.be/Xeta7tK9J5c
 Scrolls matcap by pressing the hotkey "F6": https://youtu.be/m3Tnw4Agi-M
 ![](http://pasteall.org/pic/show.php?id=119185)
 
-6) Buttons "Nout" & "Restore".
+6)Buttons "Nout" & "Restore".
 
 I turn out object normals for quick visual determination of wall thickness. The button "Restore" turns the normals in the opposite direction and, if desired, makes the editable object unique. https://youtu.be/DDSEMU_MHnc
 
