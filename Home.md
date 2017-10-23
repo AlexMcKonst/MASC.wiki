@@ -1,6 +1,5 @@
 **"SBox".**
 
-Hello everybody!
 An attempt to solve the problem with instability in "Bsurfaces" can be counted). Namely, Reorder Splines, which does not always work stably.
 WIP "MASC" tab: "SBox"
 Now you can simply select in order all the splines in the direction of motion and press the "Connecter" button. All splines will be assembled into one object in the correct order and then use the "Bsurfaces" functionality as usual. Mesh will go in the direction in which it is necessary.
