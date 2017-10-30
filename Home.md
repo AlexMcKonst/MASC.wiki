@@ -23,6 +23,7 @@ The Button **"CW"**: create the one ring or the connection of the two rings (bé
 Bevel & magic & rock&roll
 
 The Button "**Bv ||**" https://youtu.be/b0_sAtNMQQA V 0.2 ]https://youtu.be/nQX2Ch1_dXA
+![](http://pasteall.org/pic/show.php?id=119891)
 The Button "**Bv ==**![](http://pasteall.org/pic/show.php?id=119885)
 **"RL"** Render prop
 
