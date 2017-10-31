@@ -13,7 +13,7 @@ The "Curver" button also converts the selected edges into curves.
 **"SRCH"**
 
 The first review is the search function **"SRCH"** duplicates the selected objects. Search the position and rotation of coordinates in space: https://youtu.be/MZ1GiW5RNyc I tried to implement a search function for duplicates. this feature I saw in G. M.
-
+![](http://pasteall.org/pic/show.php?id=119914)
 https://youtu.be/I1_xVNE2N_8
 
 The Button **"CW"**
